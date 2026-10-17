@@ -7,3 +7,7 @@
 - type: tags
   title: Tags
   url: /tags/
+
+- type: bio
+  title: Bio
+  url: /bio/
